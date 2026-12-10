@@ -1,0 +1,18 @@
+
+{
+ 
+   "categories" : [
+                    {
+                        "categoriName": "Electronic",
+                        "product" : [  "laptop","mobile","tables"  ]
+                    },
+                    {
+                        "categoriName":"clothing",
+                        "product" : ["shirt","jeans","Jacket"]
+                    }
+                ]
+}
+
+
+
+ 

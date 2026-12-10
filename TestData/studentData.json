@@ -1,0 +1,47 @@
+{
+ "students":[{
+            "studentId"         :"ST001",
+            "PersonalDetails"   :{
+                
+                                "FirstName":"shrikant",
+                                "LastName" : "Gopnarayan",
+                                 "age"     : 25   
+                                },
+            "CourseDatails"     :{
+                                "courseName": "Palywright",
+                                "duration"  : " 3.5 months",
+                                "fees"      : 25000
+                                },
+            "Subject"           :[{
+                                "subjectName":"JavaScript",
+                                "marks"      : 85
+                                },
+                                {"subjectName":"SQL",
+                                "marks" : 90
+                                }]
+
+            },
+            {
+            "studentId"         :"ST002",
+            "PersonalDetails"   :{
+                
+                                "FirstName":"Jai",
+                                "LastName" : "kale",
+                                 "age"     : 20   
+                                },
+            "CourseDatails"     :{
+                                "courseName": "paython",
+                                "duration"  : " 4 months",
+                                "fees"      : 30000
+                                },
+            "Subject"           :[{
+                                "subjectName":"TypeScript",
+                                "marks"      : 95
+                                },
+                                {"subjectName":"MySQL",
+                                 "marks"      : 90
+                                }]
+
+            }]
+    
+}
